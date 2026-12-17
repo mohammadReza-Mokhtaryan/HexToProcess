@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:0369a1&height=210&section=header&text=FROM%20CODE%20TO%20EXECUTION&fontSize=36&fontColor=f8fafc&fontAlignY=38&desc=Windows%20Internals%20%7C%20Low-Level%20Programming%20%7C%20Reverse%20Engineering&descSize=14&descAlignY=58&descColor=cbd5e1" width="100%" alt="From Code to Execution Banner" />
-
 <h1 dir="rtl">⚡ از کد تا اجرا</h1>
 
 <p dir="rtl">
@@ -10,35 +8,23 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Language-Persian%20%7C%20English-0284c7?style=for-the-badge&labelColor=0d1117" alt="Language: Persian | English" />
-  <img src="https://img.shields.io/badge/Platform-Windows-2563eb?style=for-the-badge&labelColor=0d1117" alt="Platform: Windows" />
-  <img src="https://img.shields.io/badge/Focus-Windows%20Internals-7c3aed?style=for-the-badge&labelColor=0d1117" alt="Focus: Windows Internals" />
-  <img src="https://img.shields.io/badge/Module-01-0891b2?style=for-the-badge&labelColor=0d1117" alt="Module: 01" />
+  <kbd>Language: Persian | English</kbd>
+  <kbd>Platform: Windows</kbd>
+  <kbd>Focus: Windows Internals</kbd>
+  <kbd>Module: 01</kbd>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Lessons-06-10b981?style=flat-square&labelColor=1e293b" alt="Lessons: 06" />
-  <img src="https://img.shields.io/badge/Slides-140-f59e0b?style=flat-square&labelColor=1e293b" alt="Slides: 140" />
-  <img src="https://img.shields.io/badge/Edition-Persian-38bdf8?style=flat-square&labelColor=1e293b" alt="Edition: Persian" />
-  <img src="https://img.shields.io/badge/Status-Available-22c55e?style=flat-square&labelColor=1e293b" alt="Status: Available" />
-</p>
-
-<p dir="rtl">
-  <a href="#about">درباره مجموعه</a> •
-  <a href="#roadmap">مسیر یادگیری</a> •
-  <a href="#module-01">ماژول اول</a> •
-  <a href="#tools">ابزارها</a> •
-  <a href="#audience">مخاطبان و پیش‌نیازها</a> •
-  <a href="#structure">ساختار مخزن</a> •
-  <a href="#resources">منابع</a> •
-  <a href="#contributing">مشارکت</a>
+  <kbd>Lessons: 06</kbd>
+  <kbd>Slides: 140</kbd>
+  <kbd>Edition: Persian | English</kbd>
+  <kbd>Status: Available</kbd>
 </p>
 
 </div>
 
 ---
 
-<a id="about"></a>
 <div dir="rtl">
 
 ## 🚀 درباره این مجموعه
@@ -53,7 +39,6 @@
 
 <br />
 
-<a id="roadmap"></a>
 <div dir="rtl">
 
 ## 🧭 مسیر یادگیری
@@ -64,7 +49,7 @@
 flowchart TB
     subgraph BUILD ["1. Build Time"]
         direction LR
-        A("Source Code") --> B("Compilation & Linking") --> C("Assembly") --> D("PE Format")
+        A("Source Code") --> B("Compilation") --> C("Assembly & Object Files") --> D("Linking & PE Format")
     end
 
     subgraph RUN ["2. Runtime"]
@@ -88,7 +73,6 @@ flowchart TB
 
 <br />
 
-<a id="module-01"></a>
 <div dir="rtl">
 
 ## 📚 ماژول اول | از کد تا پردازش در حال اجرا
@@ -99,7 +83,7 @@ flowchart TB
   <kbd>140 SLIDES</kbd>
 </p>
 
-شش درس این ماژول، زنجیره تبدیل کد به یک برنامه در حال اجرا را از زوایای مختلف بررسی می‌کنند. برای مشاهده ریزسرفصل‌های هر درس، روی عنوان آن در بخش زیر جدول کلیک کنید.
+شش درس این ماژول، زنجیره تبدیل کد به یک برنامه در حال اجرا را از زوایای مختلف بررسی می‌کنند. ریزسرفصل‌های هر درس در بخش «جزئیات سرفصل‌ها» پس از جدول آمده‌اند.
 
 <table dir="rtl" width="100%">
   <thead>
@@ -108,58 +92,50 @@ flowchart TB
       <th align="right">عنوان درس</th>
       <th align="right">محور اصلی</th>
       <th align="center">اسلاید</th>
-      <th align="center">فایل</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center"><strong>01</strong></td>
-      <td align="right"><a href="#lesson-01"><strong>Compilation &amp; Linking</strong></a></td>
+      <td align="right"><strong>Compilation &amp; Linking</strong></td>
       <td align="right">از کد منبع تا فایل اجرایی</td>
       <td align="center"><code>20</code></td>
-      <td align="center"><a href="./Module1/Module1_1_compilation.pdf"><img src="https://img.shields.io/badge/PDF-Open-0284c7?style=flat-square&labelColor=0f172a" alt="درس اول" /></a></td>
     </tr>
     <tr>
       <td align="center"><strong>02</strong></td>
-      <td align="right"><a href="#lesson-02"><strong>Portable Executable (PE)</strong></a></td>
+      <td align="right"><strong>Portable Executable (PE)</strong></td>
       <td align="right">کالبدشکافی ساختار فایل‌های اجرایی ویندوز</td>
       <td align="center"><code>44</code></td>
-      <td align="center"><a href="./Module1/Module1_2_pe.pdf"><img src="https://img.shields.io/badge/PDF-Open-0284c7?style=flat-square&labelColor=0f172a" alt="درس دوم" /></a></td>
     </tr>
     <tr>
       <td align="center"><strong>03</strong></td>
-      <td align="right"><a href="#lesson-03"><strong>Windows Processes &amp; Threads</strong></a></td>
+      <td align="right"><strong>Windows Processes &amp; Threads</strong></td>
       <td align="right">درک ساختار پردازش‌ها و ریسه‌ها در ویندوز</td>
       <td align="center"><code>31</code></td>
-      <td align="center"><a href="./Module1/Module1_3_process.pdf"><img src="https://img.shields.io/badge/PDF-Open-0284c7?style=flat-square&labelColor=0f172a" alt="درس سوم" /></a></td>
     </tr>
     <tr>
       <td align="center"><strong>04</strong></td>
-      <td align="right"><a href="#lesson-04"><strong>WoW64 Architecture</strong></a></td>
+      <td align="right"><strong>WoW64 Architecture</strong></td>
       <td align="right">اجرای برنامه‌های ۳۲ بیتی روی ویندوز ۶۴ بیتی</td>
       <td align="center"><code>16</code></td>
-      <td align="center"><a href="./Module1/Module1_4_wow64.pdf"><img src="https://img.shields.io/badge/PDF-Open-0284c7?style=flat-square&labelColor=0f172a" alt="درس چهارم" /></a></td>
     </tr>
     <tr>
       <td align="center"><strong>05</strong></td>
-      <td align="right"><a href="#lesson-05"><strong>Shellcode &amp; PIC</strong></a></td>
+      <td align="right"><strong>Shellcode &amp; PIC</strong></td>
       <td align="right">کد مستقل از موقعیت و نحوه تعامل آن با ویندوز</td>
       <td align="center"><code>14</code></td>
-      <td align="center"><a href="./Module1/Module1_5_shellcode.pdf"><img src="https://img.shields.io/badge/PDF-Open-0284c7?style=flat-square&labelColor=0f172a" alt="درس پنجم" /></a></td>
     </tr>
     <tr>
       <td align="center"><strong>06</strong></td>
-      <td align="right"><a href="#lesson-06"><strong>PE Loaders &amp; Manual Mapping</strong></a></td>
+      <td align="right"><strong>PE Loaders &amp; Manual Mapping</strong></td>
       <td align="right">سازوکار بارگذاری فایل‌های اجرایی در حافظه</td>
       <td align="center"><code>15</code></td>
-      <td align="center"><a href="./Module1/Module1_6_pe_loaders.pdf"><img src="https://img.shields.io/badge/PDF-Open-0284c7?style=flat-square&labelColor=0f172a" alt="درس ششم" /></a></td>
     </tr>
   </tbody>
 </table>
 
 ### 📑 جزئیات سرفصل‌ها
 
-<a id="lesson-01"></a>
 <details dir="rtl" open>
 <summary><strong>01 — Compilation &amp; Linking</strong> &nbsp;·&nbsp; <kbd>20 Slides</kbd> &nbsp;·&nbsp; از کد منبع تا فایل اجرایی</summary>
 
@@ -171,13 +147,8 @@ flowchart TB
 - شناخت معماری `.NET`، `CLR`، `JIT` و `FCL`.
 - درک تفاوت فایل اجرایی `Native` و کد میانی.
 
-<p>
-  <a href="./Module1/Module1_1_compilation.pdf"><strong>📖 مشاهده درس اول (PDF)</strong></a>
-</p>
-
 </details>
 
-<a id="lesson-02"></a>
 <details dir="rtl">
 <summary><strong>02 — Portable Executable (PE)</strong> &nbsp;·&nbsp; <kbd>44 Slides</kbd> &nbsp;·&nbsp; کالبدشکافی ساختار فایل‌های اجرایی ویندوز</summary>
 
@@ -193,13 +164,8 @@ flowchart TB
 - ساختار `Import Table`، `IAT` و `INT`.
 - آشنایی با `Section Caves` و `Code Caves`.
 
-<p>
-  <a href="./Module1/Module1_2_pe.pdf"><strong>📖 مشاهده درس دوم (PDF)</strong></a>
-</p>
-
 </details>
 
-<a id="lesson-03"></a>
 <details dir="rtl">
 <summary><strong>03 — Windows Processes &amp; Threads</strong> &nbsp;·&nbsp; <kbd>31 Slides</kbd> &nbsp;·&nbsp; درک ساختار پردازش‌ها و ریسه‌ها در ویندوز</summary>
 
@@ -216,13 +182,8 @@ flowchart TB
 - ساختارهای `ETHREAD` و `KTHREAD`.
 - شناخت `PEB` و `TEB` و ارتباط آن‌ها با `FS/GS`.
 
-<p>
-  <a href="./Module1/Module1_3_process.pdf"><strong>📖 مشاهده درس سوم (PDF)</strong></a>
-</p>
-
 </details>
 
-<a id="lesson-04"></a>
 <details dir="rtl">
 <summary><strong>04 — WoW64 Architecture</strong> &nbsp;·&nbsp; <kbd>16 Slides</kbd> &nbsp;·&nbsp; چگونه برنامه‌های ۳۲ بیتی روی ویندوز ۶۴ بیتی اجرا می‌شوند؟</summary>
 
@@ -236,13 +197,8 @@ flowchart TB
 - تفاوت سگمنت‌های کد ۳۲ و ۶۴ بیتی.
 - آشنایی با `Heaven's Gate` و دستور `RETF`.
 
-<p>
-  <a href="./Module1/Module1_4_wow64.pdf"><strong>📖 مشاهده درس چهارم (PDF)</strong></a>
-</p>
-
 </details>
 
-<a id="lesson-05"></a>
 <details dir="rtl">
 <summary><strong>05 — Shellcode &amp; Position Independent Code</strong> &nbsp;·&nbsp; <kbd>14 Slides</kbd> &nbsp;·&nbsp; شناخت کد مستقل از موقعیت و نحوه تعامل آن با ویندوز</summary>
 
@@ -257,13 +213,8 @@ flowchart TB
 - ساخت کد باینری با `YASM`.
 - آشنایی با تبدیل کد C به اسمبلی با `MSVC` و `MASM`.
 
-<p>
-  <a href="./Module1/Module1_5_shellcode.pdf"><strong>📖 مشاهده درس پنجم (PDF)</strong></a>
-</p>
-
 </details>
 
-<a id="lesson-06"></a>
 <details dir="rtl">
 <summary><strong>06 — PE Loaders &amp; Manual Mapping</strong> &nbsp;·&nbsp; <kbd>15 Slides</kbd> &nbsp;·&nbsp; درک سازوکار بارگذاری فایل‌های اجرایی در حافظه</summary>
 
@@ -278,17 +229,12 @@ flowchart TB
 - آشنایی با `Transacted Hollowing`.
 - بررسی `Module Overloading`.
 
-<p>
-  <a href="./Module1/Module1_6_pe_loaders.pdf"><strong>📖 مشاهده درس ششم (PDF)</strong></a>
-</p>
-
 </details>
 
 </div>
 
 <br />
 
-<a id="tools"></a>
 <div dir="rtl">
 
 ## 🛠️ ابزارها و فناوری‌های مورد استفاده
@@ -336,7 +282,6 @@ flowchart TB
 
 <br />
 
-<a id="audience"></a>
 <div dir="rtl">
 
 ## 🎯 مخاطبان و پیش‌نیازها
@@ -412,7 +357,6 @@ flowchart TB
 
 <br />
 
-<a id="structure"></a>
 <div dir="rtl">
 
 ## 📂 ساختار مخزن
@@ -433,10 +377,9 @@ From-Code-to-Execution/
 
 <br />
 
-<a id="resources"></a>
 <div dir="rtl">
 
-## 🔗 منابع و مطالعه بیشتر
+## 📚 منابع و مطالعه بیشتر
 
 <table dir="rtl" width="100%">
   <thead>
@@ -448,35 +391,35 @@ From-Code-to-Execution/
   <tbody>
     <tr>
       <td align="right">مباحث پایه و پیشرفته ساختار <code>PE</code></td>
-      <td align="right"><a href="https://learn.microsoft.com/en-us/windows/win32/debug/pe-format">PE Format Documentation — Microsoft Learn</a></td>
+      <td align="right">PE Format Documentation — Microsoft Learn</td>
     </tr>
     <tr>
       <td align="right"><code>Windows Internals</code></td>
-      <td align="right"><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/">Windows Driver &amp; Internals — Microsoft Learn</a></td>
+      <td align="right">Windows Driver &amp; Internals — Microsoft Learn</td>
     </tr>
     <tr>
       <td align="right"><code>Process</code> و <code>Thread</code></td>
-      <td align="right"><a href="https://learn.microsoft.com/en-us/windows/win32/procthread/processes-and-threads">Processes and Threads — Microsoft Learn</a></td>
+      <td align="right">Processes and Threads — Microsoft Learn</td>
     </tr>
     <tr>
       <td align="right"><code>Process Hollowing</code></td>
-      <td align="right"><a href="https://github.com/hasherezade/libpeconv/tree/master/run_pe">hasherezade / libpeconv (run_pe)</a></td>
+      <td align="right">hasherezade / libpeconv (run_pe)</td>
     </tr>
     <tr>
       <td align="right"><code>Process Doppelgänging</code></td>
-      <td align="right"><a href="https://github.com/hasherezade/process_doppelganging">hasherezade / process_doppelganging</a></td>
+      <td align="right">hasherezade / process_doppelganging</td>
     </tr>
     <tr>
       <td align="right"><code>Module Overloading</code></td>
-      <td align="right"><a href="https://github.com/hasherezade/module_overloading">hasherezade / module_overloading</a></td>
+      <td align="right">hasherezade / module_overloading</td>
     </tr>
     <tr>
       <td align="right"><code>WoW64</code> و <code>Heaven's Gate</code></td>
-      <td align="right"><a href="https://github.com/rwfpl/rewolf-wow64ext">rwfpl / rewolf-wow64ext</a></td>
+      <td align="right">rwfpl / rewolf-wow64ext</td>
     </tr>
     <tr>
       <td align="right">مرجع آموزشی تکمیلی</td>
-      <td align="right"><a href="https://github.com/hasherezade/malware_training_vol1">hasherezade / malware_training_vol1</a></td>
+      <td align="right">hasherezade / malware_training_vol1</td>
     </tr>
   </tbody>
 </table>
@@ -484,7 +427,7 @@ From-Code-to-Execution/
 ## ⚠️ نکات استفاده و مالکیت معنوی
 
 > [!NOTE]
-> - این مجموعه نسخه فارسی آموزشی و تدوین‌شده با اعتبار **Mohammad Reza Mokhtarian** است.
+> - این مجموعه به‌صورت آموزشی تدوین شده و با اعتبار **Mohammad Reza Mokhtarian** است.
 > - حقوق مالکیت معنوی محتوای اصلی، اسلایدها، نمودارها و کدهای متعلق به منابع مرجع محفوظ است.
 > - منابع و پروژه‌های خارجی مطابق مجوز و شرایط انتشار خودشان قابل استفاده هستند.
 
@@ -496,7 +439,6 @@ From-Code-to-Execution/
 
 <br />
 
-<a id="contributing"></a>
 <div dir="rtl">
 
 ## ⭐ مشارکت در توسعه
@@ -519,13 +461,11 @@ From-Code-to-Execution/
 <em>Understand the Code. Explore the Internals. Master the Execution.</em>
 
 <p>
-  <sub>Persian Edition • Translation &amp; Educational Development: <strong>Mohammad Reza Mokhtarian</strong></sub>
+  <sub>Persian &amp; English Editions • Educational Development: <strong>Mohammad Reza Mokhtarian</strong></sub>
 </p>
 
 <p dir="rtl">
   ⭐ اگر این مجموعه برایتان مفید است، با دادن <strong>Star</strong> به مخزن از توسعه آن حمایت کنید.
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0369a1,50:1e1b4b,100:0d1117&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
